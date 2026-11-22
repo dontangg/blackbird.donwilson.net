@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join a game – Blackbird!</title>
+  <meta name="description" content="You're invited to a game of Blackbird! Open the app to join with the code.">
+  <meta name="robots" content="noindex">
+  <meta name="apple-itunes-app" content="app-id=563960217">
+  <meta name="theme-color" content="#8a4b14">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    .code { font-family: var(--display); font-size: 2.6rem; letter-spacing: 0.3em; margin: 8px 0 4px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./">‹ Blackbird!</a>
+
+    <article class="panel doc cta">
+      <h1>You're invited to a game</h1>
+      <p>A friend is waiting for you in Blackbird! Multiplayer. Their code is</p>
+      <p class="code" id="code">······</p>
+      <p>With Blackbird! on this phone or tablet, opening this link joins the game. Or open Blackbird!, tap Multiplayer, then Join with a Code, and type the code.</p>
+      <p>Don't have Blackbird! yet? Get it here, then open this link again:</p>
+      <div class="badges">
+        <a class="badge" href="https://apps.apple.com/app/id563960217">
+          <img src="images/app-store-badge.svg" width="180" height="60" alt="Download on the App Store">
+        </a>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=net.donwilson.blackbird">
+          <img src="images/google-play-badge.png" width="201" height="60" alt="Get it on Google Play">
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <nav>
+      <a href="./">Home</a>
+      <a href="support">Support</a>
+      <a href="privacy">Privacy policy</a>
+    </nav>
+    <p>© 2012–2026 Robert Wilson</p>
+  </footer>
+  <script>
+    // The code from the link (?code=ABC234), in the letters codes use
+    var code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^ABCDEFGHJKMNPQRSTUVWXYZ23456789]/g, "").slice(0, 6);
+    if (code.length === 6) document.getElementById("code").textContent = code;
+  </script>
+</body>
+</html>

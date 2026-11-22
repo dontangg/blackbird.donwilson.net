@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CSQ82ASM86.net.donwilson.Blackbird"],
+        "components": [
+          { "/": "/join", "comment": "A multiplayer invitation: /join?code=ABC234" },
+          { "/": "/join.html" }
+        ]
+      }
+    ]
+  }
+}
