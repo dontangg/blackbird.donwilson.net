@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "net.donwilson.blackbird",
+      "sha256_cert_fingerprints": [
+        "1B:30:F9:21:5B:D3:9E:34:DD:B8:32:D6:69:2C:EB:61:9A:0F:E3:C3:2D:47:8F:BE:42:12:26:FD:DA:FD:95:D5",
+        "FE:99:2C:EF:85:CD:27:98:7A:CD:E5:2E:18:2B:B1:A4:3A:92:E3:4A:2C:E1:01:9D:02:44:ED:BC:30:D5:89:DC",
+        "80:79:2F:11:0F:2F:6B:18:B2:4C:BB:FC:99:9F:22:1F:C9:5A:9E:6D:DF:71:2F:09:64:07:4C:AF:D8:C4:31:5F"
+      ]
+    }
+  }
+]
