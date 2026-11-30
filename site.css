@@ -97,7 +97,7 @@ h3 { font-size: 1.45rem; }
   -webkit-overflow-scrolling: touch;
 }
 .shots figure { margin: 0; scroll-snap-align: start; }
-.shots img { border-radius: 12px; box-shadow: 0 3px 12px rgba(47, 33, 20, 0.3); aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
+.shots img { border-radius: 12px; box-shadow: 0 3px 12px rgba(47, 33, 20, 0.3); aspect-ratio: 1600 / 736; object-fit: cover; width: 100%; }
 .shots figcaption { font-size: 0.95rem; color: var(--ink-soft); margin-top: 8px; text-align: center; }
 .hint { font-size: 0.9rem; color: var(--ink-soft); text-align: center; margin: 4px 0 0; }
 
